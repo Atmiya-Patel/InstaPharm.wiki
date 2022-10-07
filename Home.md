@@ -1,1 +1,2 @@
 Welcome to the InstaPharm wiki!
+The purpose of private repositories is to save your code without having it in the open. Such as programs that are proprietary for you at the moment and that you don't want to share. Effectively it's just a place to back-up your private code in a remote repository.
